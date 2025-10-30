@@ -1,5 +1,5 @@
 #navbar {
-    background-color: rgb(199, 199, 199);
+    background-color: rgb(31, 29, 29);
 }
 
 
@@ -9,8 +9,39 @@
     background-color: rgb(255, 255, 255);
     text-align: center;
    
-    margin-top: 200px;
+    margin-top: 150px;
     border-radius: 0%;
     
 }
+
+ body {
+  text-align: center;
+  margin-top: 1px;
+  font-family: Arial, sans-serif;
+}
+
+
+
+.search-bar {
+  width: 400px;           
+  height: 50px;           
+  border: 1px solid #ccc; 
+  border-radius: 25px;    
+  padding: 0 15px;       
+  font-size: 18px;       
+  outline: none;          
+}
+
+
+
+.search-button {
+  height: 45px;             
+  padding: 0 20px;          
+  font-size: 18px;
+  border-radius: 25px;      
+  border: 1px solid #ccc;
+  background-color: #f8f9fa;
+  cursor: pointer;
+}
+
 
